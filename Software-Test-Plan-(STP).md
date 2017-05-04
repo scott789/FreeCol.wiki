@@ -1,5 +1,5 @@
 
-# Uninitialized Global Variables
+# Uninitialized Global Variables #
 <game img or icon>
-## Final Project: Free Col
-### Software Quality Assurance Plan
+## Final Project: Free Col ##
+### Software Quality Assurance Plan ###
