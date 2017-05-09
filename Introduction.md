@@ -25,9 +25,9 @@ Testing is the process of analyzing a software item to detect the differences be
 •	Milestones, 
 •	Schedules, and
 •	Risk assumptions and constraints.
-		1.3 Scope 
+	1.3 Scope 
 (Specify the plans for producing both scheduled and unscheduled updates to the Software Test Plan (change management). Methods for distribution of updates shall be specified along with version control and configuration management requirements must be defined.)
 Testing will be performed at several points in the life cycle as the product is constructed. Testing is a very 'dependent' activity. As a result, test planning is a continuing activity performed throughout the system development life cycle. Test plans must be developed for each level of product testing.
 
-		1.5 Definitions and Acronyms 
+	1.5 Definitions and Acronyms 
 (Specify definitions of all terms and agency acronyms required to properly interpret the Software Test Plan. Reference may be made to the Glossary of Terms on the IRMC web page.) 
