@@ -11,6 +11,19 @@ According to Robert Cecil Martin (2002 Agile Software Development: Principles, P
 
 ![Abstractness vs. Instability chart](https://github.com/scott789/FreeCol/blob/master/TestingMetrics/JDepend%20Initial%20Stability-Abstract%20Analysis.PNG)
 
+Using JDepend we can identify the packages with the Abstractness/Instability ratios that are most deviant from ideal. The packages that are the most in need of review are:
+
+* common.io
+* common.util
+* common.model.pathfinding
+* common
+* common.i18n
+* common.option
+* common.io.sza
+* commoon.resources
+
+Upon further analysis we can see that the Ca number (how responsible this package is for the functionality of other packages) is highest for common.model, common.util, and common.io. This is good reason to focus in on these three packages for optimization of class usage.
+
 7.1 Test Deliverables
 _(Identify the deliverable documents from the test process. Test input and output data should be identified as deliverables. Testing report logs, test incident reports, test summary reports, and metrics' reports must be considered testing deliverables.)_
 
