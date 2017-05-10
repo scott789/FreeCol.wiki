@@ -22,7 +22,7 @@ Using JDepend we can identify the packages with the Abstractness/Instability rat
 * common.io.sza
 * commoon.resources
 
-Upon further analysis we can see that the Ca number (how responsible this package is for the functionality of other packages) is highest for common.model, common.util, and common.io. This is good reason to focus in on these three packages for optimization of class usage.
+Upon further analysis we can see that the Ca number (how responsible this package is for the functionality of other packages) is highest for `common.model`, `common.util`, and `common.io`. This is good reason to focus in on these three packages for optimization of class usage. The reasoning for considering these packages is derived from the Dependency Inversion Principle (Robert C. Martin, 2003), which states that "high level modules should not depend on low level modules". 
 
 7.1 Test Deliverables
 _(Identify the deliverable documents from the test process. Test input and output data should be identified as deliverables. Testing report logs, test incident reports, test summary reports, and metrics' reports must be considered testing deliverables.)_
