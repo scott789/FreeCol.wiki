@@ -2,7 +2,9 @@
 
 
 7. TESTING PROCESS
-(Identify the methods and criteria used in performing test activities. Define the specific methods and procedures for each type of test. Define the detailed criteria for evaluating test results.) 
+_(Identify the methods and criteria used in performing test activities. Define the specific methods and procedures for each type of test. Define the detailed criteria for evaluating test results.) _
+
+One of the first testing practices that was completed was running the built-in test cases located in the test directory. This was completed in order to establish a base-level for comparing changes in the future. We can use this as a benchmark for regression testing changes to the code because we know that out-of-the-box, all of the built-in test cases passed.
 
 7.1 Test Deliverables
 (Identify the deliverable documents from the test process. Test input and output data should be identified as deliverables. Testing report logs, test incident reports, test summary reports, and metrics' reports must be considered testing deliverables.)
