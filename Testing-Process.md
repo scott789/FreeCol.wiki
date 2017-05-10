@@ -7,7 +7,7 @@ _(Identify the methods and criteria used in performing test activities. Define t
 
 One of the first testing practices that was completed was running the built-in test cases located in the test directory. This was completed in order to establish a base-level for comparing changes in the future. We can use this as a benchmark for regression testing changes to the code because we know that out-of-the-box, all of the built-in test cases passed.
 
-According to Robert Cecil Martin (2002 Agile Software Development: Principles, Patterns and Practices. Pearson Education. ISBN 0-13-597444-5), the ideal packages are either completely abstract and stable (I=0, A=1) or completely concrete and unstable (I=1, A=0). Using JDepend, we are able to identify that there are 7 packages which fall outside of the acceptable range. The chart displaying this metric can be found under TestingMetrics.
+According to Robert Cecil Martin (2002 Agile Software Development: Principles, Patterns and Practices. Pearson Education. ISBN 0-13-597444-5), the ideal packages are either completely abstract and stable (I=0, A=1) or completely concrete and unstable (I=1, A=0). Using JDepend, we are able to identify that most packages fall outside of the acceptable range. The chart displaying this metric can be found under TestingMetrics.
 
 ![Abstractness vs. Instability chart](https://github.com/scott789/FreeCol/blob/master/TestingMetrics/JDepend%20Initial%20Stability-Abstract%20Analysis.PNG)
 
