@@ -1,7 +1,7 @@
 # Features to be Tested
 
 3. FEATURES TO BE TESTED
-(Identify all software features and combinations of software features to be tested. Identify the test design specifications associated with each feature and each combination of features.)
+_(Identify all software features and combinations of software features to be tested. Identify the test design specifications associated with each feature and each combination of features.)_
 
 Using JDepend we can identify the packages with the Abstractness/Instability ratios that are most deviant from ideal. The packages that are the most in need of review are:
 
