@@ -3,5 +3,10 @@
 3. FEATURES TO BE TESTED
 _(Identify all software features and combinations of software features to be tested. Identify the test design specifications associated with each feature and each combination of features.)_
 
+Upon usage of JDepend, we determined that the following classes were both the most deviant from desirable Abstractness/Instability ratios, and were the most responsible for functionality used by other classes. That means these classes should be looked at:
 
+* common.model
+* common.util
+* common.io
 
+Issue trackers have been opened for these packages.
