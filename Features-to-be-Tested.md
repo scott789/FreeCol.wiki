@@ -9,4 +9,9 @@ Upon usage of JDepend, we determined that the following classes were both the mo
 * common.util
 * common.io
 
+Upon usage of Codecity, we determined that the following classes were both overly complex and impact the performance of the program most:
+
+*Player - Contains 215 duplicate lines of code and 253 methods
+*Unit - Contains 317 duplicate lines of code and 242 methods
+
 Issue trackers have been opened for these packages.
