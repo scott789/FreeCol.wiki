@@ -36,6 +36,28 @@ After running Codecity on our code, a Jacoco Test Coverage XML report was genera
 
 ***
 
+Another further test metric was SourceForge Metrics. We focused in on the metric titled "Method Lines of Code" which identifies methods with large lines of code. The packages/classes with the worst ratios can be seen below:
+
+![Worst Offending Packages](https://github.com/scott789/FreeCol/blob/master/TestingMetrics/SourceForge%20Metric%20List%20-%20Worst%20Offending%20Packages.PNG)
+
+Furthermore, the classes that need to be looked at are below with the package name above it's list of problem classes:
+
+**server.model**
+ServerPlayer
+ServerColony
+ServerRegion
+
+**server.generator**
+SimpleMapGenerator
+TerrainGenerator
+FreeColMapLoader
+
+**tools**
+TranslationReport
+ForestMaker
+GenerateDocumentation
+RiverMaker
+
 
 7.1 Test Deliverables
 _(Identify the deliverable documents from the test process. Test input and output data should be identified as deliverables. Testing report logs, test incident reports, test summary reports, and metrics' reports must be considered testing deliverables.)_
