@@ -14,7 +14,7 @@ _The Software Test Plan (STP) is designed to prescribe the scope, approach, reso
 
 _(Describe, at a high level, the scope, approach, resources, and schedule of the testing activities. Provide a concise summary of the test plan objectives, the products to be delivered, major work activities, major work products, major milestones, required resources, and master high-level schedules, budget, and effort requirements.)_
 
-_The objective for our team is to optimize the quality of the code in this application so that it is easier on the resources of players who run this game. With a currently repository of 110,000+ lines of code, we will not be able to test or improve every portion of the game. However, we will use testing features and quality analytics to determine where we can have the greatest influence over inefficient code._
+The objective for our team is to optimize the quality of the code in this application so that it is easier on the resources of players who run this game. With a currently repository of 110,000+ lines of code, we will not be able to test or improve every portion of the game. However, we will use testing features and quality analytics to determine where we can have the greatest influence over inefficient code.
 
 We plan to deliver:
 * at least 50 individual optimizations
