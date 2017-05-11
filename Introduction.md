@@ -26,17 +26,17 @@ We plan to deliver:
 
 _Testing is the process of analyzing a software item to detect the differences between existing and required conditions and to evaluate the features of the software item. (This may appear as a specific document (such as a Test Specification), or it may be part of the organization's standard test approach. For each level of testing, there should be a test plan and an appropriate set of deliverables. The test strategy should be clearly defined and the Software Test Plan acts as the high-level test plan. Specific testing activities will have their own test plan. Refer to section 5 of this document for a detailed list of specific test plans.)_
 
-_Specific test plan components include:_
-_* Purpose for this level of test,_
-_* Items to be tested,_
-_* Features to be tested,_
-_* Features not to be tested,_
-_* Management and technical approach,_
-_* Pass / Fail criteria,_
-_* Individual roles and responsibilities,_
-_* Milestones, _
-_* Schedules, and_
-_* Risk assumptions and constraints._
+Specific test plan components include:
+* Purpose for this level of test,
+* Items to be tested,
+* Features to be tested,
+* Features not to be tested,
+* Management and technical approach,
+* Pass / Fail criteria,
+* Individual roles and responsibilities,
+* Milestones, 
+* Schedules, and
+* Risk assumptions and constraints
 
 1.3 Scope 
 
