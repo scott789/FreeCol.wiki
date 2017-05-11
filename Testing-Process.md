@@ -43,20 +43,20 @@ Another further test metric was SourceForge Metrics. We focused in on the metric
 Furthermore, the classes that need to be looked at are below with the package name above it's list of problem classes:
 
 **server.model**
-ServerPlayer
-ServerColony
-ServerRegion
+* ServerPlayer
+* ServerColony
+* ServerRegion
 
 **server.generator**
-SimpleMapGenerator
-TerrainGenerator
-FreeColMapLoader
+* SimpleMapGenerator
+* TerrainGenerator
+* FreeColMapLoader
 
 **tools**
-TranslationReport
-ForestMaker
-GenerateDocumentation
-RiverMaker
+* TranslationReport
+* ForestMaker
+* GenerateDocumentation
+* RiverMaker
 
 
 7.1 Test Deliverables
