@@ -1,6 +1,5 @@
 # Testing Process
 
-
 7. TESTING PROCESS
 
 _(Identify the methods and criteria used in performing test activities. Define the specific methods and procedures for each type of test. Define the detailed criteria for evaluating test results.)_
@@ -23,6 +22,14 @@ Using JDepend we can identify the packages with the Abstractness/Instability rat
 * commoon.resources
 
 Upon further analysis we can see that the Ca number (how responsible this package is for the functionality of other packages) is highest for `common.model`, `common.util`, and `common.io`. This is good reason to focus in on these three packages for optimization of class usage. The reasoning for considering these packages is derived from the Dependency Inversion Principle (Robert C. Martin, 2003), which states that "high level modules should not depend on low level modules". 
+
+
+Another approach we took to testing the complexity of methods was by using Codecity. Codecity is a code visualization tool that indicates which methods can be problematic. More specifically, it measures how many methods have been declared, how many declared fields are apparent, and the amount of problem markers. Minimizing the amount of source code and maximizing efficiency is an integral aspect of development. Conveniently, Codecity can expose duplicate lines of code. 
+
+After running Codecity on our code, a Jacoco Test Coverage XML report was generated which measures the numbers of lines in the source code, number of branches, and how many lines/branches were not covered by tests. 
+
+![Codecity Report]
+(https://github.com/scott789/FreeCol/blob/master/TestingMetrics/CodeCity%20Report.png)
 
 7.1 Test Deliverables
 _(Identify the deliverable documents from the test process. Test input and output data should be identified as deliverables. Testing report logs, test incident reports, test summary reports, and metrics' reports must be considered testing deliverables.)_
