@@ -9,6 +9,8 @@ Upon usage of JDepend, we determined that the following classes were both the mo
 * common.util
 * common.io
 
+***
+
 Upon usage of Codecity, we determined that the following classes were both overly complex and impact the performance of the program most:
 
 * Player - Contains 215 duplicate lines of code and 253 methods
@@ -16,5 +18,24 @@ Upon usage of Codecity, we determined that the following classes were both overl
 
 * Unit - Contains 317 duplicate lines of code and 242 methods![](https://github.com/scott789/FreeCol/blob/master/TestingMetrics/codecityunit.png)
 
-
 Issue trackers have been opened for these packages.
+
+***
+
+Upon using SourceForge Metrics, we determines that the following package/class combos contain methods with exceptionally large volumes of code:
+
+**server.model**
+* ServerPlayer
+* ServerColony
+* ServerRegion
+
+**server.generator**
+* SimpleMapGenerator
+* TerrainGenerator
+* FreeColMapLoader
+
+**tools**
+* TranslationReport
+* ForestMaker
+* GenerateDocumentation
+* RiverMaker
