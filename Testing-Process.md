@@ -28,8 +28,7 @@ Another approach we took to testing the complexity of methods was by using Codec
 
 After running Codecity on our code, a Jacoco Test Coverage XML report was generated which measures the numbers of lines in the source code, number of branches, and how many lines/branches were not covered by tests. 
 
-![Codecity Report]
-(https://github.com/scott789/FreeCol/blob/master/TestingMetrics/CodeCity%20Report.png)
+![Codecity Report](https://github.com/scott789/FreeCol/blob/master/TestingMetrics/CodeCity%20Report.png)
 
 7.1 Test Deliverables
 _(Identify the deliverable documents from the test process. Test input and output data should be identified as deliverables. Testing report logs, test incident reports, test summary reports, and metrics' reports must be considered testing deliverables.)_
