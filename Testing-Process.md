@@ -58,6 +58,13 @@ Furthermore, the classes that need to be looked at are below with the package na
 * GenerateDocumentation
 * RiverMaker
 
+***
+
+Using FindBugs, we were able to identify several issues rated as Scariest and Scary. These issues were given precedence over the Toubling of Of Concern bugs. These bugs can be seen below:
+
+![BugFinder - Scariest and Scary bugs](https://github.com/scott789/FreeCol/blob/master/TestingMetrics/BugFinder%20-%20Scariest%20and%20Scary%20bugs.PNG)
+
+
 
 7.1 Test Deliverables
 _(Identify the deliverable documents from the test process. Test input and output data should be identified as deliverables. Testing report logs, test incident reports, test summary reports, and metrics' reports must be considered testing deliverables.)_
