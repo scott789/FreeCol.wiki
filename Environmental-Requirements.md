@@ -7,13 +7,13 @@
 	8.1 Hardware
 (Identify the computer hardware and network requirements needed to complete test activities.)
 
-Online network connectivity for playing online and a machine running java version "1.8.0_31"
+* Online network connectivity for playing online and a machine running java version "1.8.0_31"
 
 	8.2 Software
 (Identify the software requirements needed to complete testing activities.)
 
-macOS Sierra 10.12.3 or Windows 7
-Eclipse Neon with enough space for the Java project (~200MB)
+* macOS Sierra 10.12.3 or Windows 7
+* Eclipse Neon with enough space for the Java project (~200MB)
 
 8.3 Security
 (Identify the testing environment security and asset protection requirements.)
