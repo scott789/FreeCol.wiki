@@ -4,8 +4,6 @@
 8. ENVIRONMENTAL REQUIREMENTS
 	(Specify both the necessary and desired properties of the test environment including the physical characteristics, communications, mode of usage, and testing supplies. Also provide the levels of security required to perform test activities. Identify special test tools needed and other testing needs (space, machine time, and stationary supplies. Identify the source of all needs that is not currently available to the test group.) 
 
-Eclipse Neon with enough space for the Java project (~200MB)
-
 	8.1 Hardware
 (Identify the computer hardware and network requirements needed to complete test activities.)
 
@@ -15,6 +13,7 @@ Online network connectivity for playing online and a machine running java versio
 (Identify the software requirements needed to complete testing activities.)
 
 macOS Sierra 10.12.3 or Windows 7
+Eclipse Neon with enough space for the Java project (~200MB)
 
 8.3 Security
 (Identify the testing environment security and asset protection requirements.)
