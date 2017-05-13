@@ -39,3 +39,12 @@ Upon using SourceForge Metrics, we determines that the following package/class c
 * ForestMaker
 * GenerateDocumentation
 * RiverMaker
+
+***
+
+Using SonarLint, we were able to determine potential new bugs and quality issues in our code.
+
+![](https://github.com/scott789/FreeCol/blob/master/TestingMetrics/sonarlint.png)
+
+
+***
