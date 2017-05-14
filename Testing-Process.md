@@ -1,6 +1,6 @@
-# 9. Testing Process
+# 7. Testing Process
 
-## 9.1 Testing Process Details
+## 7.1 Testing Process Details
 
 _(Identify the methods and criteria used in performing test activities. Define the specific methods and procedures for each type of test. Define the detailed criteria for evaluating test results.)_
 
@@ -72,17 +72,17 @@ Using SonarLint, we were able to determine the following bugs:
 
 
 
-## 9.2 Test Deliverables
+## 7.2 Test Deliverables
 _(Identify the deliverable documents from the test process. Test input and output data should be identified as deliverables. Testing report logs, test incident reports, test summary reports, and metrics' reports must be considered testing deliverables.)_
 
-## 9.3 Testing Tasks
+## 7.3 Testing Tasks
 _(Identify the set of tasks necessary to prepare for and perform testing activities. Identify all intertask dependencies and any specific skills required.)_
 
-## 9.4 Responsibilities
+## 7.4 Responsibilities
 (Identify the groups responsible for managing, designing, preparing, executing, witnessing, checking, and resolving test activities. These groups may include the developers, testers, operations staff, technical support staff, data administration staff, and the user staff.)
 
-## 9.5 Resources
+## 7.5 Resources
 _(Identify the resources allocated for the performance of testing tasks. Identify the organizational elements or individuals responsible for performing testing activities. Assign specific responsibilities. Specify resources by category. If automated tools are to be used in testing, specify the source of the tools, availability, and the usage requirements.)_
 
-## 9.6 Schedule
+## 7.6 Schedule
 Initially, we wanted to establish a benchmark for future tests so we ran the built-in test cases included with the application. This will allow us to keep an eye to the future and use these results for regression testing.
