@@ -21,7 +21,7 @@ Specific test plan components include:
 * Management and technical approach
 * Pass / Fail criteria
 * Individual roles and responsibilities
-* Milestones,
+* Milestones
 * Schedules
 * Risk assumptions and constraints
 
