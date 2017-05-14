@@ -55,3 +55,9 @@ As seen here, the sun.misc.Launcher$AppClassLoader classloader was the number 1 
 ***
 
 General Java coding style conventions were to be tested using the CheckStyle eclipse plugin. This tool evaluates the code and returns suggestions to keep the coding style up to date with current conventions.
+
+**Conventions to be tested**
+* Correct indention
+* No useless whitespace
+* Correct usage of new lines for the code if it is too long
+
