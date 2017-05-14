@@ -5,7 +5,7 @@
 The out-of-the-box unit tests all passed when we began this project. These unit tests can be ran by using the Ant Test All feature.
  
 ## 5.2 Integration Testing 
-This application was tested using several different operating systems, including Windows 10 and Macintosh Yosemite. It worked well with these different OS.	 
+This application was tested using several operating systems, including Windows 10 and macOS Sierra.	 
 
 ## 5.3 Interface Testing 
 (Testing done to ensure that the application operates efficiently and effectively outside the application boundary with all interface systems.)
