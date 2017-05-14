@@ -8,7 +8,7 @@
 ## 8.2 Software
 (Identify the software requirements needed to complete testing activities.)
 
-* macOS Sierra 10.12.3 or Windows 7
+* macOS Sierra 10.12.3 or Windows 7+
 * Eclipse Neon with enough space for the Java project (~200MB)
 
 ## 8.3 Security
