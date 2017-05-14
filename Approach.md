@@ -23,4 +23,5 @@ The out-of-the-box unit tests all passed when we began this project. These unit 
 (Testing conducted to determine whether or not a system satisfies the acceptance criteria and to enable the customer to determine whether or not to accept the system. Acceptance testing ensures that customer requirements' objectives are met and that all components are correctly included in a customer package.)
 
 ## 5.8 Beta Testing
-(Testing, done by the customer, using a pre-release version of the product to verify and validate that the system meets business functional requirements. The purpose of beta testing is to detect application faults, failures, and defects.)
+
+Before running any test cases, we built and ran the project to manually test its functionality.
