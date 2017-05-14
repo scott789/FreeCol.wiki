@@ -11,4 +11,4 @@ We decided to suspend testing when running CodeCity. It detected that some metho
 We may resume testing of the code after the changes made in 6.2 passed unit testing.
 
 ## 6.4 Approval Criteria
-(Specify the conditions that need to be met to approve test results. Define the formal testing approval process.)
+The program passed all unit tests and real life consumers said the game was "fun".
