@@ -2,8 +2,6 @@
 
 ## 5.1 Component Testing 
 
-_(Testing conducted to verify the implementation of the design for one software element (e.g., unit, module) or a collection of software elements. Sometimes called unit testing. The purpose of component testing is to ensure that the program logic is complete and correct and ensuring that the component works as designed.)_
-
 The out-of-the-box unit tests all passed when we began this project. These unit tests can be ran by using the Ant Test All feature.
  
 ## 5.2 Integration Testing 
