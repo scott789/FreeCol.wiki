@@ -1,4 +1,4 @@
-# 6. Features to be Tested
+# 3. Features to be Tested
 
 Upon usage of JDepend, we determined that the following classes were both the most deviant from desirable Abstractness/Instability ratios, and were the most responsible for functionality used by other classes. That means these classes should be looked at:
 
