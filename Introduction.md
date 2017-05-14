@@ -27,9 +27,6 @@ Specific test plan components include:
 
 ## 1.3 Scope 
 
-_(Specify the plans for producing both scheduled and unscheduled updates to the Software Test Plan (change management). Methods for distribution of updates shall be specified along with version control and configuration management requirements must be defined.)_
-_Testing will be performed at several points in the life cycle as the product is constructed. Testing is a very 'dependent' activity. As a result, test planning is a continuing activity performed throughout the system development life cycle. Test plans must be developed for each level of product testing._
-
 We will be using an agile development process for determining where, why, and how to make optimizations for the code. This means that as issues arise we will tackle them and use our incremental progress to determine what is possible given our finite amount of developer time and extremely tight budget.
 
 ## 1.4 Definitions and Acronyms 
