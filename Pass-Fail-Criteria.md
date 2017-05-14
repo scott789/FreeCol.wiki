@@ -8,7 +8,7 @@ An item has passed testing if the same test succeeds after the change has been i
 We decided to suspend testing when running CodeCity. It found that some methods had too many lines of code. It was at this point that the team suspended use of the code.
 
 ## 6.3 Resumption Criteria
-(Specify the conditions that need to be met to resume testing activities after suspension. Specify the test items that must be repeated when testing is resumed.)
+We may resume testing of the code after the changes made in 6.2 passed unit testing.
 
 ## 6.4 Approval Criteria
 (Specify the conditions that need to be met to approve test results. Define the formal testing approval process.)
