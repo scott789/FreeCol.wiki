@@ -1,6 +1,6 @@
-# Testing Process
+# 9. Testing Process
 
-7. TESTING PROCESS
+## 9.1 Testing Process Details
 
 _(Identify the methods and criteria used in performing test activities. Define the specific methods and procedures for each type of test. Define the detailed criteria for evaluating test results.)_
 
@@ -72,20 +72,17 @@ Using SonarLint, we were able to determine the following bugs:
 
 
 
-7.1 Test Deliverables
+## 9.2 Test Deliverables
 _(Identify the deliverable documents from the test process. Test input and output data should be identified as deliverables. Testing report logs, test incident reports, test summary reports, and metrics' reports must be considered testing deliverables.)_
 
-	7.2 Testing Tasks
+## 9.3 Testing Tasks
 _(Identify the set of tasks necessary to prepare for and perform testing activities. Identify all intertask dependencies and any specific skills required.)_
 
-	7.3 Responsibilities
+## 9.4 Responsibilities
 (Identify the groups responsible for managing, designing, preparing, executing, witnessing, checking, and resolving test activities. These groups may include the developers, testers, operations staff, technical support staff, data administration staff, and the user staff.)
 
-	7.4 Resources
+## 9.5 Resources
 _(Identify the resources allocated for the performance of testing tasks. Identify the organizational elements or individuals responsible for performing testing activities. Assign specific responsibilities. Specify resources by category. If automated tools are to be used in testing, specify the source of the tools, availability, and the usage requirements.)_
 
-	7.5 Schedule
-_(Identify the high level schedule for each testing task. Establish specific milestones for initiating and completing each type of test activity, for the development of a comprehensive plan, for the receipt of each test input, and for the delivery of test output. Estimate the time required to do each test activity.)_
-_(When planning and scheduling testing activities, it must be recognized that the testing process is iterative based on the testing task dependencies.)_
-
+## 9.6 Schedule
 Initially, we wanted to establish a benchmark for future tests so we ran the built-in test cases included with the application. This will allow us to keep an eye to the future and use these results for regression testing.
