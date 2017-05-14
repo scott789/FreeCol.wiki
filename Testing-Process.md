@@ -73,7 +73,8 @@ Using SonarLint, we were able to determine the following bugs:
 
 
 ## 7.2 Test Deliverables
-_(Identify the deliverable documents from the test process. Test input and output data should be identified as deliverables. Testing report logs, test incident reports, test summary reports, and metrics' reports must be considered testing deliverables.)_
+
+Testing metrics have been placed in the TestingMetrics on the main repository branch.
 
 ## 7.3 Testing Tasks
 _(Identify the set of tasks necessary to prepare for and perform testing activities. Identify all intertask dependencies and any specific skills required.)_
