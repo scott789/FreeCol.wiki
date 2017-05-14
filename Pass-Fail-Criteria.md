@@ -2,10 +2,10 @@
 
 
 ## 6.1  Pass/Fail Criteria
-(Specify the criteria to be used to determine whether each item has passed or failed testing.)
+An item has passed testing if the same test succeeds after the change has been implemented. This can be accomplished through regression testing unit tests and by designing new unit tests that include the new features.
 
 ## 6.2 Suspension Criteria
-(Specify the criteria used to suspend all or a portion of the testing activity on test items associated with the plan.)
+We decided to suspend testing when running CodeCity. It found that some methods had too many lines of code. It was at this point that the team suspended use of the code.
 
 ## 6.3 Resumption Criteria
 (Specify the conditions that need to be met to resume testing activities after suspension. Specify the test items that must be repeated when testing is resumed.)
