@@ -14,15 +14,15 @@ We plan to deliver:
 ## 1.2 Testing Strategy 
 
 Specific test plan components include:
-* Purpose for this level of test,
-* Items to be tested,
-* Features to be tested,
-* Features not to be tested,
-* Management and technical approach,
-* Pass / Fail criteria,
-* Individual roles and responsibilities,
-* Milestones, 
-* Schedules, and
+* Purpose for this level of test
+* Items to be tested
+* Features to be tested
+* Features not to be tested
+* Management and technical approach
+* Pass / Fail criteria
+* Individual roles and responsibilities
+* Milestones,
+* Schedules
 * Risk assumptions and constraints
 
 ## 1.3 Scope 
