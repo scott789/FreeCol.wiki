@@ -3,7 +3,7 @@
 
 ## 1.1 Objectives 
 
-The objective for our team is to optimize the quality of the code in this application so that it is easier on the resources of players who run this game. With a currently repository of 110,000+ lines of code, we will not be able to test or improve every portion of the game. However, we will use testing features and quality analytics to determine where we can have the greatest influence over inefficient code.
+The objective for our team is to optimize the quality of the code in this application so that it is easier on the resources of players who run this game. With a repository of 110,000+ lines of code, we will not be able to test or improve every portion of the game. However, we will use testing features and quality analytics to determine where we can have the greatest influence over inefficient code.
 
 We plan to deliver:
 * performance optimizations
