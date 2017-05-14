@@ -61,3 +61,6 @@ General Java coding style conventions were to be tested using the CheckStyle ecl
 * No useless whitespace
 * Correct usage of new lines for the code if it is too long
 
+***
+
+The FreeCol.java class was noted to be excessively large and have some very complex methods. These methods surely have high Cyclomatic Complexities. The Cyclomatic Complexity of the handleArgs was too be tested using the PMD eclipse plugin
