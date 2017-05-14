@@ -65,6 +65,12 @@ Using FindBugs, we were able to identify several issues rated as Scariest and Sc
 ![BugFinder - Scariest and Scary bugs](https://github.com/scott789/FreeCol/blob/master/TestingMetrics/BugFinder%20-%20Scariest%20and%20Scary%20bugs.PNG)
 
 
+***
+
+Using SonarLint, we were able to determine the following bugs:
+![](https://github.com/scott789/FreeCol/blob/master/TestingMetrics/sonarlint.png)
+
+
 
 7.1 Test Deliverables
 _(Identify the deliverable documents from the test process. Test input and output data should be identified as deliverables. Testing report logs, test incident reports, test summary reports, and metrics' reports must be considered testing deliverables.)_
