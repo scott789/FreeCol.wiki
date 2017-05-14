@@ -5,7 +5,7 @@
 The out-of-the-box unit tests all passed when we began this project. These unit tests can be ran by using the Ant Test All feature.
  
 ## 5.2 Integration Testing 
-(Testing conducted in which software elements, hardware elements, or both are combined and tested until the entire system has been integrated. The purpose of integration testing is to ensure that design objectives are met and ensures that the software, as a complete entity, complies with operational requirements. Integration testing is also called System Testing.)	 
+This application was tested using several different operating systems, including Windows 10 and Macintosh Yosemite. It worked well with these different OS.	 
 
 ## 5.3 Interface Testing 
 (Testing done to ensure that the application operates efficiently and effectively outside the application boundary with all interface systems.)
