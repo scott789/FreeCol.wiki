@@ -48,6 +48,9 @@ Using SonarLint, we were able to determine potential new bugs and quality issues
 
 Potentially memory leaks were to be found using the Eclipse Memory Analyzer. This tool evaluates the code and identifies packages that might cause memory leaks and hurt performance of the game.
 
+
+![](https://github.com/scott789/FreeCol/blob/master/TestingMetrics/Eclipse-Memory-Analysis/pages/chart11.png)
+
 ***
 
 General Java coding style conventions were to be tested using the CheckStyle eclipse plugin. This tool evaluates the code and returns suggestions to keep the coding style up to date with current conventions.
