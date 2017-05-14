@@ -9,10 +9,13 @@
 * Features (availability, response time), Defect removal procedures, and Verification and validation plans.) 
 
 ## 2.1 Program Modules 
-* JDepend
-* CodeCity
-* SonarLint
+* JDepend 
 * SourceForge Metrics
+* CodeCity 
+* SonarLint
+* Checkstyle
+* Eclipse Memory Analyzer 
+* PMD 
 * FindBugs
 		
 ## 2.2 User Procedures 
