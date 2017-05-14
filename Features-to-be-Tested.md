@@ -48,8 +48,9 @@ Using SonarLint, we were able to determine potential new bugs and quality issues
 
 Potentially memory leaks were to be found using the Eclipse Memory Analyzer. This tool evaluates the code and identifies packages that might cause memory leaks and hurt performance of the game.
 
-
 ![](https://github.com/scott789/FreeCol/blob/master/TestingMetrics/Eclipse-Memory-Analysis/pages/chart11.png)
+
+As seen here, the sun.misc.Launcher$AppClassLoader package was the number 1 suspect for memory leakage.
 
 ***
 
