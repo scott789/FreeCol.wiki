@@ -2,8 +2,9 @@
 
 ## 2.1 Program Modules 
 * net.sf.freecol package
-** Test cyclomatic complexity of the 
-* Analyze possible leakage in sun.misc.Launcher$AppClassLoader classloader
+* * Test cyclomatic complexity of the 
+* sun.misc.Launcher$AppClassLoader classloader
+* * Analyze possible leakage
 
 * JDepend 
 * SourceForge Metrics
