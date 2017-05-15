@@ -93,14 +93,16 @@ A cyclomatic complexity of 60 for this method was very high, likely due to the a
 Testing metrics have been placed in the TestingMetrics on the main repository branch.
 
 ## 7.3 Testing Tasks
-_(Identify the set of tasks necessary to prepare for and perform testing activities. Identify all intertask dependencies and any specific skills required.)_
+
 In order to prepare for the testing activities, the specific tools were needed be installed via the eclipse marketplace, or via other means. Some tools that were not available on the eclipse marketplace needed to be installed by downloading the plug in and adding them to the plugin directory of the eclipse project. This was done on Mac by finding Eclipse in the finder, right clicking and clicking "Show package Contents." Once inside of this directory, the plugin folder is available for the plugins that were not available in the eclipse marketplace
 
 ## 7.4 Responsibilities
-(Identify the groups responsible for managing, designing, preparing, executing, witnessing, checking, and resolving test activities. These groups may include the developers, testers, operations staff, technical support staff, data administration staff, and the user staff.)
+
+Each member of the group was responsible for running 2-3 tools to identify which areas of the code would receive attention. These results have been committed to the Testing Metrics folder in the main repository. Each team member then created issues resolved issues through commit messages.
 
 ## 7.5 Resources
-_(Identify the resources allocated for the performance of testing tasks. Identify the organizational elements or individuals responsible for performing testing activities. Assign specific responsibilities. Specify resources by category. If automated tools are to be used in testing, specify the source of the tools, availability, and the usage requirements.)_
+
+Each group member identified their tools in their commits to the Testing Metrics directory.
 
 ## 7.6 Schedule
 Initially, we wanted to establish a benchmark for future tests so we ran the built-in test cases included with the application. This will allow us to keep an eye to the future and use these results for regression testing.
