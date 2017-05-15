@@ -24,4 +24,4 @@ This application was tested using several operating systems, including Windows 1
 
 ## 5.8 Beta Testing
 
-Before running any test cases, we built and ran the project to manually test its functionality.
+Before running any test cases, we built and ran the project to play the game and test its functionality.
