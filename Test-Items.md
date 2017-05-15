@@ -3,6 +3,8 @@
 ## 2.1 Program Modules 
 * net.sf.freecol package
   * Test cyclomatic complexity
+* src/net/sf/freecol/common
+  * Check method of comparing of integer objects
 * sun.misc.Launcher$AppClassLoader classloader
   * Analyze possible leakage
 
