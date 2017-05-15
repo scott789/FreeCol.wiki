@@ -33,8 +33,6 @@ We will be using an agile development process for determining where, why, and ho
 
 ## 1.4 Definitions and Acronyms 
 
-_(Specify definitions of all terms and agency acronyms required to properly interpret the Software Test Plan. Reference may be made to the Glossary of Terms on the IRMC web page.)_
-
 **Cyclomatic complexity** is a software metric (measurement), used to indicate the complexity of a program. It is a quantitative measure of the number of linearly independent paths through a program's source code.
 
 **Memory Leak** - a failure in a program to release discarded memory, causing impaired performance or failure.
