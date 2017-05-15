@@ -2,7 +2,7 @@
 
 ## 2.1 Program Modules 
 * net.sf.freecol package
-* * Test cyclomatic complexity of
+* * Test cyclomatic complexity
 * sun.misc.Launcher$AppClassLoader classloader
 * * Analyze possible leakage
 
