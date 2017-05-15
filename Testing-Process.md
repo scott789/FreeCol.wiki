@@ -81,9 +81,11 @@ These details show that while indentation issues were the prevalent, there were 
 
 ***
 
-Using PMD, we were able to identify more common programming flaws. Most notably, we were able to identify some Cyclomatic Complexity issues. Of these cyclomatic complexity issues, the highest was from the FreeCol.java class as seen below:
+Using PMD, we were able to identify more common programming flaws. Most notably, we were able to identify some Cyclomatic Complexity issues. Of these cyclomatic complexity issues, the highest was from the FreeCol.java class's handleArgs method as seen below:
 
-![](https://github.com/scott789/FreeCol/blob/master/TestingMetrics/PMD/pmd.png)
+![](https://github.com/scott789/FreeCol/blob/master/TestingMetrics/PMD/handleargs.png)
+
+A cyclomatic complexity of 60 for this method was very high, likely due to the amount of if statements inside of it. An issue was created to lower the complexity of this method and ultimately the complexity was lowered to 22.
 
 
 ## 7.2 Test Deliverables
