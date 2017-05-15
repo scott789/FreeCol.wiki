@@ -46,6 +46,22 @@ Using SonarLint, we were able to determine potential new bugs and quality issues
 
 ***
 
+Using JArchitect, we were able to view various code metrics for FreeCol, some of which uncovered potential quality issues affecting how the game runs. 
+
+![](https://github.com/scott789/FreeCol/blob/master/TestingMetrics/JArchitect.png)
+
+Some of these code metrics included rules that were broken by the code style. Some of these violations were:
+* Types too big
+* Methods too complex
+* Methods with too many parameters
+* Methods too complex
+* Methods too big
+* Methods with too many local variables
+
+Issues related to these violations are noted in the issue tracker.
+
+***
+
 Potentially memory leaks were to be found using the Eclipse Memory Analyzer. This tool evaluates the code and identifies packages that might cause memory leaks and hurt performance of the game.
 
 ![](https://github.com/scott789/FreeCol/blob/master/TestingMetrics/Eclipse-Memory-Analysis/pages/chart11.png)
