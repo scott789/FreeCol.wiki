@@ -63,4 +63,6 @@ General Java coding style conventions were to be tested using the CheckStyle ecl
 
 ***
 
-The FreeCol.java class was noted to be excessively large and have some very complex methods. These methods surely have high Cyclomatic Complexities. The Cyclomatic Complexity of the handleArgs was too be tested using the PMD eclipse plugin
+The FreeCol.java class was noted to be excessively large and have some very complex methods. These methods surely have high Cyclomatic Complexities. The Cyclomatic Complexity of the handleArgs was too be tested using the PMD eclipse plugin.
+
+* Cyclomatic complexity of handleArgs() method noted to be 60 before refactor.
