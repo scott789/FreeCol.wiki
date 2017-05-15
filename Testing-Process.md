@@ -82,6 +82,7 @@ These details show that while indentation issues were the prevalent, there were 
 ***
 
 Using PMD, we were able to identify more common programming flaws. Most notably, we were able to identify some Cyclomatic Complexity issues. Of these cyclomatic complexity issues, the highest was from the FreeCol.java class as seen below:
+
 ![](https://github.com/scott789/FreeCol/blob/master/TestingMetrics/PMD/pmd.png)
 
 
