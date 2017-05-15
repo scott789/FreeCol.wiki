@@ -79,6 +79,10 @@ The more detailed breakdown of the code style issues can be seen below:
 
 These details show that while indentation issues were the prevalent, there were other common issues. Other common issues included the usage of unnecessary white space, too many capitalized letters, and empty lines being followed by a paragraph tag
 
+***
+
+Using PMD, we were able to identify more common programming flaws. Most notably, we were able to identify some Cyclomatic Complexity issues. Of these cyclomatic complexity issues, the highest was from the FreeCol.java class as seen below:
+
 
 ## 7.2 Test Deliverables
 
