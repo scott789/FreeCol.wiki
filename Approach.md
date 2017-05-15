@@ -5,19 +5,24 @@
 The out-of-the-box unit tests all passed when we began this project. These unit tests can be ran by using the Ant Test All feature.
  
 ## 5.2 Integration Testing 
+
 This application was tested using several operating systems, including Windows 10 and macOS Sierra.	 
 
 ## 5.3 Interface Testing 
-(Testing done to ensure that the application operates efficiently and effectively outside the application boundary with all interface systems.)
+
+The application was tested on devices with varying screen sizes and resolutions to ensrue that the game engine interface would still be compatible.
 	
 ## 5.4 Security Testing
-(Testing done to ensure that the application systems control and auditability features of the application are functional.)
+
+Tests for security may include SQL injections when user text is involved. This application does not reach out to the internet, so this provides relief in what needs to be tested for security.
 
 ## 5.5 Performance Testing
-(Testing done to ensure that that the application performs to customer expectations (response time, availability, portability, and scalability)).
+
+In addition to playing, the developers ran the game through normal means in order to ensure a smooth flow and acceptable lag times.
 
 ## 5.6 Regression Testing
-(Testing done to ensure that that applied changes to the application have not adversely affected previously tested functionality.)
+
+Unit tests were re-ran in order to ensure nothing was broken in the optimization process.
 
 ## 5.7 Acceptance Testing
 
