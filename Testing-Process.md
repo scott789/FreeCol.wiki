@@ -72,7 +72,7 @@ Using SonarLint, we were able to determine the following bugs:
 
 Using Checkstyle, we were able to identify the following deviations from standard coding practices.
 ![](https://github.com/scott789/FreeCol/blob/master/TestingMetrics/Checkstyle/checkstyleViolationsChart.png)
-
+As seen here, the main deviations were indentation issues.
 
 
 ## 7.2 Test Deliverables
