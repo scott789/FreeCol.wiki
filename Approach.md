@@ -20,7 +20,8 @@ This application was tested using several operating systems, including Windows 1
 (Testing done to ensure that that applied changes to the application have not adversely affected previously tested functionality.)
 
 ## 5.7 Acceptance Testing
-(Testing conducted to determine whether or not a system satisfies the acceptance criteria and to enable the customer to determine whether or not to accept the system. Acceptance testing ensures that customer requirements' objectives are met and that all components are correctly included in a customer package.)
+
+After we made changes to the project, we played the game again to verify the product was market-ready.
 
 ## 5.8 Beta Testing
 
