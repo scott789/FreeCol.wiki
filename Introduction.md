@@ -11,6 +11,7 @@ We plan to deliver:
 * less resource utilization
 * introduce a new feature of gameplay
 * Improved code readability and correspondence to conventions
+* Improved coding structure and organization
 
 ## 1.2 Testing Strategy 
 
