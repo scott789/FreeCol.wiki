@@ -74,6 +74,10 @@ Using Checkstyle, we were able to identify the following deviations from standar
 ![](https://github.com/scott789/FreeCol/blob/master/TestingMetrics/Checkstyle/checkstyleViolationsChart.png)
 As seen here, the main deviations were indentation issues.
 
+The more detailed breakdown of the code style issues can be seen below:
+![](https://github.com/scott789/FreeCol/blob/master/TestingMetrics/Checkstyle/checkstyleViolationsOverView.png)
+These details show that while indentation issues were the prevalent, there were other common issues. Other common issues included the usage of unnecessary white space, too many capitalized letters, and empty lines being followed by a <p> tag
+
 
 ## 7.2 Test Deliverables
 
