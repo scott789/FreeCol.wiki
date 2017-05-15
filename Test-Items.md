@@ -1,6 +1,9 @@
 # 2. Test Items
 
 ## 2.1 Program Modules 
+* Test cyclomatic complexity of the net.sf.freecol package
+* Analyze possible leakage in sun.misc.Launcher$AppClassLoader classloader
+
 * JDepend 
 * SourceForge Metrics
 * CodeCity 
