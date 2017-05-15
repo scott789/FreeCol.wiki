@@ -13,4 +13,5 @@
   * Check size of the class and number of methods in class
 		
 ## 2.2 User Procedures 
-(Describe the testing to be performed on all user documentation to ensure that it is correct, complete, and comprehensive.)
+
+After a test or change to the code is completed, each developer shall run the unit tests again to ensure that nothing has broken. This will satisfy regression testing requirements. In addition, new tests may be created so that the new changes can be tested in the future.
