@@ -78,6 +78,12 @@ Although this tool mostly reported common code violations such as "Types too big
 
 ***
 
+Using JaCoCo tests, we were able to run automated tests in the ANT build file. These tests didn't help much with detecting problems in the code because a lot of the tests failed, and the ones that did run passed.
+
+![](https://github.com/scott789/FreeCol/blob/master/TestingMetrics/JaCoCo.png)
+
+***
+
 Using Checkstyle, we were able to identify the following deviations from standard coding practices.
 ![](https://github.com/scott789/FreeCol/blob/master/TestingMetrics/Checkstyle/checkstyleViolationsChart.png)
 As seen here, the main deviations were indentation issues.
