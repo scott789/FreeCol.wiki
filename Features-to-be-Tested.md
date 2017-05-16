@@ -62,6 +62,14 @@ Issues related to these violations are noted in the issue tracker.
 
 ***
 
+Using JaCoCo tests, we were able to run automated tests in the ANT build file. Most of these tests failed, but the ones that did pass were successful. A screenshot of the summary output for these tests is below.
+
+![](https://github.com/scott789/FreeCol/blob/master/TestingMetrics/JaCoCo.png)
+
+No issues to report from these tests.
+
+***
+
 Potentially memory leaks were to be found using the Eclipse Memory Analyzer. This tool evaluates the code and identifies packages that might cause memory leaks and hurt performance of the game.
 
 ![](https://github.com/scott789/FreeCol/blob/master/TestingMetrics/Eclipse-Memory-Analysis/pages/chart11.png)
