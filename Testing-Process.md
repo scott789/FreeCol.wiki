@@ -70,6 +70,14 @@ Using SonarLint, we were able to determine the following bugs:
 
 ***
 
+Using JArchitect, we were able to view various code metrics for FreeCol, some of which uncovered potential quality issues affecting how the game runs.
+
+![](https://github.com/scott789/FreeCol/blob/master/TestingMetrics/JArchitect.png)
+
+Although this tool mostly reported common code violations such as "Types too big", "Methods too complex", and "Methods with too many parameters", hundreds of these errors in our code can cause problems and depending on how these methods and types are implemented, they could be fairly easy to resolve.
+
+***
+
 Using Checkstyle, we were able to identify the following deviations from standard coding practices.
 ![](https://github.com/scott789/FreeCol/blob/master/TestingMetrics/Checkstyle/checkstyleViolationsChart.png)
 As seen here, the main deviations were indentation issues.
