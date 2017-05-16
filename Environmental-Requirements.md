@@ -15,7 +15,7 @@ There were no testing environment security requirements.
 
 ## 8.4 Tools
 
-JDepend, SourceForge Metrics, CodeCity, Sonar Lint, Checkstyle, Eclipse Memory Analyzer, PMD, FindBugs.
+JDepend, SourceForge Metrics, CodeCity, Sonar Lint, Checkstyle, Eclipse Memory Analyzer, PMD, FindBugs, JArchitect.
 
 ## 8.5 Risks and Assumptions
 
